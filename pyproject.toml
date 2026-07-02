@@ -1,7 +1,7 @@
 [project]
 name = "youtube-video-sentiment-analyser"
 version = "0.1.0"
-description = "Add your description here"
+description = "A Streamlit web application that fetches YouTube video comments and performs sentiment analysis."
 authors = [
   { name="devprakash93" }
 ]
